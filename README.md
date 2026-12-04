@@ -28,18 +28,17 @@ A console-based Movie Ticket Booking System developed using C programming. This 
 
 ## Application Screenshots
 
-### 1. Project Overview
+### 1. Seat Availability
 
-![Movie Ticket Booking Overview](movie-ticket-booking-overview.png)
+![Seat Availability Output](seat-availability-output.png)
 
-### 2. Ticket Booking Output
+### 2. Movie Ticket Booking
 
-![Ticket Booking Output](book-seats-output.png)
+![Movie Ticket Booking Output](book-movie-output.png)
 
-### 3. Booking Log Output
+### 3. Booking Log
 
-![Movie Booking Log](movie-log-output.png)
-
+![Movie Booking Log](movie_log_txt_print.png)
 ## How to Run
 
 1. Clone this repository.
